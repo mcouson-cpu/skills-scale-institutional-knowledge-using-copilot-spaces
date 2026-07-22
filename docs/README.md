@@ -1,7 +1,7 @@
 # OctoAcme Project Management Docs
 
 This README provides a quick overview of OctoAcme's project management framework and links to all supporting process documents.
-
+ 
 ## Process Summary
 
 OctoAcme uses a lifecycle-based project management approach designed for consistent, cross-functional delivery. Work begins with **initiation**, where teams validate the business need, define measurable outcomes, align stakeholders, and decide whether to proceed. From there, projects move into **planning**, where work is broken into shippable increments, backlog items are prioritized with acceptance criteria, estimates are created, dependencies are mapped, and a Definition of Done is established. This gives teams a clear operational path before execution starts and helps ensure scope, timeline, and ownership are visible early.
